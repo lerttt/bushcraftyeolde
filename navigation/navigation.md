@@ -7,5 +7,6 @@ Navigation is the process of accurately obtaining one's geographical position, l
 
 {: .note }
 This page is heavily under construction. Estimated date of completion is **Late 2025**.
+
 {: .note }
 This page's children pages are under construction. Estimated date of completion is **Mid 2026**.
