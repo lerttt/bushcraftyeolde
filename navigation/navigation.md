@@ -1,5 +1,6 @@
 ---
 title: Navigation
+layout: default
 nav_order: 2
 ---
 Navigation is the process of accurately obtaining one's geographical position, locating other positions, and planning and undertaking routes.
